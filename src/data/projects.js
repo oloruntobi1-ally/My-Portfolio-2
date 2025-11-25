@@ -1,6 +1,6 @@
 import passwordStrengthChecker from "../assets/passwordstrenghtchecker.png";
 import cybersecuritydashboard from "../assets/cybersecuritydashboard.png";
-import portfolioimage1 from "../assets/Portfolio.png";
+import portfolioimage1 from "../assets/Portfolio.PNG";
 import ipchecker from "../assets/ipchecker.png";
 
 const projects = [
