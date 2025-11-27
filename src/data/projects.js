@@ -11,7 +11,7 @@ const projects = [
     description:
       "A cybersecurity Portfolio Built with React, Vite, and Tailwind CSS for responsive design.",
     tech: ["React", "Tailwind CSS", "Vite"],
-    link: "https://my-portfolio-three-azure-95.vercel.app",
+    link: "https://my-portfolio-2-gold.vercel.app/",
     github: "https://github.com/oloruntobi1-ally",
   },
   {
